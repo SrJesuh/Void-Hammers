@@ -1,0 +1,24 @@
+{
+	"format_version": "1.8.0",
+	"animations": {
+		"animation.void_hammer.first_person_hold": {
+			"loop": true,
+			"bones": {
+				"root_item": {
+					"rotation": [93.4709, 62.7667, -28.8896],
+					"position": [3, 23, 4]
+				}
+			}
+		},
+		"animation.void_hammer.third_person_hold": {
+			"loop": true,
+			"bones": {
+				"root_item": {
+					"rotation": [90, 0, 0],
+					"position": [0, 21.2, -3.5],
+					"scale": 0.6
+				}
+			}
+		}
+	}
+}

@@ -1,0 +1,8 @@
+pack.name=Void Hammers [RP] [beta - 0.1.1]
+pack.description=Hammers... That´s all for now.
+item.void:iron_hammer=Iron Hammer
+item.void:copper_hammer=Copper Hammer
+item.void:gold_hammer=Gold Hammer
+item.void:diamond_hammer=§dDiamond Hammer§r
+item.void:netherite_hammer=§dNetherite Hammer§r
+item.void:reinforced_stick=Reinforced Stick

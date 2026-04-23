@@ -1,0 +1,80 @@
+{
+    "format_version": "1.20.50",
+    "minecraft:item": {
+        "description": {
+            "identifier": "void:gold_hammer",
+            "menu_category": {
+                "category": "equipment",
+                "group": "itemGroup.name.pickaxe"
+            }
+        },
+        "components": {
+            "minecraft:max_stack_size": 1,
+            "minecraft:icon": "void_gold_hammer",
+            "minecraft:damage": 2,
+            
+            "minecraft:digger": {
+                "use_efficiency": true,
+                "destroy_speeds": [
+                    { "speed": 11, "block": "minecraft:deepslate" },
+                    { "speed": 11, "block": "minecraft:cobbled_deepslate" },
+                    { "speed": 11, "block": "minecraft:deepslate_lapis_ore" },
+                    { "speed": 11, "block": "minecraft:deepslate_coal_ore" },
+                    { "speed": 11, "block": "minecraft:deepslate_gold_ore" },
+                    { "speed": 11, "block": "minecraft:deepslate_copper_ore" },
+                    { "speed": 11, "block": "minecraft:deepslate_iron_ore" },
+                    { "speed": 11, "block": "minecraft:deepslate_emerald_ore" },
+                    { "speed": 11, "block": "minecraft:deepslate_redstone_ore" },
+
+                    
+                    { "speed": 10, "block": "minecraft:emerald_ore" },
+                    { "speed": 10, "block": "minecraft:coal_ore" },
+                    { "speed": 10, "block": "minecraft:iron_ore" },
+                    { "speed": 10, "block": "minecraft:copper_ore" },
+                    { "speed": 10, "block": "minecraft:gold_ore" },
+                    { "speed": 10, "block": "minecraft:redstone_ore" },
+                    { "speed": 10, "block": "minecraft:lapis_ore" },
+                    { "speed": 10, "block": "minecraft:nether_gold_ore" },
+                    { "speed": 10, "block": "minecraft:quartz_ore" },
+
+
+                    { "speed": 10, "block": "minecraft:stone" },
+                    { "speed": 10, "block": "minecraft:granite" },
+                    { "speed": 10, "block": "minecraft:diorite" },
+                    { "speed": 10, "block": "minecraft:andesite" },
+                    { "speed": 10, "block": "minecraft:tuff" },
+                    { "speed": 10, "block": "minecraft:calcite" },
+                    { "speed": 10, "block": "minecraft:basalt" },
+                    { "speed": 10, "block": "minecraft:cobblestone" },
+                    { "speed": 10, "block": "minecraft:end_stone" },
+                    { "speed": 10, "block": "minecraft:blackstone" },
+                    { "speed": 10, "block": "minecraft:smooth_basalt" },
+                    { "speed": 10, "block": "minecraft:netherrack" },
+
+                    
+                    { "speed": 6, "block": "minecraft:gold_block" },
+                    { "speed": 6, "block": "minecraft:iron_block" },
+                    { "speed": 6, "block": "minecraft:coal_block" },
+                    { "speed": 6, "block": "minecraft:lapis_block" },
+                    { "speed": 6, "block": "minecraft:emerald_block" },
+                    { "speed": 6, "block": "minecraft:copper_block" },
+                    { "speed": 6, "block": "minecraft:amethyst_block" },
+                    { "speed": 6, "block": "minecraft:raw_iron_block" },
+                    { "speed": 6, "block": "minecraft:raw_gold_block" },
+                    { "speed": 6, "block": "minecraft:raw_copper_block" },
+
+                    { "speed": 3, "block": "minecraft:gravel" },
+                    { "speed": 3, "block": "minecraft:sand" },
+                    { "speed": 3, "block": "minecraft:sandstone" },
+                    { "speed": 3, "block": "minecraft:red_sandstone" },
+                    { "speed": 3, "block": "minecraft:dirt" },
+                    { "speed": 3, "block": "minecraft:grass_block" }
+                ]
+            },
+            "minecraft:durability": { "max_durability": 680 },
+            "minecraft:repairable": {
+                "repair_items": [{ "items": ["gold_ingot"], "repair_amount": 400 }]
+            }
+        }
+    }
+}

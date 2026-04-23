@@ -1,0 +1,42 @@
+{
+	"format_version": 2,
+	"metadata": {
+		"authors": [
+			"SxJesuh"
+		],
+		"generated_with": {
+			"bridge": [
+				"2.7.54"
+			],
+			"dash": [
+				"0.11.7"
+			]
+		}
+	},
+	"header": {
+		"name": "pack.name",
+		"description": "pack.description",
+		"min_engine_version": [
+			1,
+			26,
+			0
+		],
+		"uuid": "9b6f389c-ec12-43b4-8676-928cc5353ef3",
+		"version": [
+			1,
+			0,
+			0
+		]
+	},
+	"modules": [
+		{
+			"type": "resources",
+			"uuid": "ecc239d8-b24b-4a19-a488-0a8efc2004ac",
+			"version": [
+				1,
+				0,
+				0
+			]
+		}
+	]
+}

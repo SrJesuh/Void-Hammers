@@ -1,0 +1,89 @@
+{
+    "format_version": "1.20.50",
+    "minecraft:item": {
+        "description": {
+            "identifier": "void:diamond_hammer",
+            "menu_category": {
+                "category": "equipment",
+                "group": "itemGroup.name.pickaxe"
+            }
+        },
+        "components": {
+            "minecraft:max_stack_size": 1,
+            "minecraft:tags": {
+                "tags": [
+                    "minecraft:transformable_items"
+                ]
+            },
+            "minecraft:icon": "void_diamond_hammer",
+            "minecraft:damage": 5,
+            
+            "minecraft:digger": {
+                "use_efficiency": true,
+                "destroy_speeds": [
+                    { "speed": 10, "block": "minecraft:deepslate" },
+                    { "speed": 10, "block": "minecraft:cobbled_deepslate" },
+                    { "speed": 10, "block": "minecraft:deepslate_lapis_ore" },
+                    { "speed": 10, "block": "minecraft:deepslate_diamond_ore" },
+                    { "speed": 10, "block": "minecraft:deepslate_coal_ore" },
+                    { "speed": 10, "block": "minecraft:deepslate_gold_ore" },
+                    { "speed": 10, "block": "minecraft:deepslate_copper_ore" },
+                    { "speed": 10, "block": "minecraft:deepslate_iron_ore" },
+                    { "speed": 10, "block": "minecraft:deepslate_emerald_ore" },
+                    { "speed": 10, "block": "minecraft:deepslate_redstone_ore" },
+                    { "speed": 10, "block": "minecraft:ancient_debris" },
+                    
+                    { "speed": 8, "block": "minecraft:emerald_ore" },
+                    { "speed": 8, "block": "minecraft:coal_ore" },
+                    { "speed": 8, "block": "minecraft:iron_ore" },
+                    { "speed": 8, "block": "minecraft:diamond_ore" },
+                    { "speed": 8, "block": "minecraft:copper_ore" },
+                    { "speed": 8, "block": "minecraft:gold_ore" },
+                    { "speed": 8, "block": "minecraft:redstone_ore" },
+                    { "speed": 8, "block": "minecraft:lapis_ore" },
+                    { "speed": 8, "block": "minecraft:nether_gold_ore" },
+                    { "speed": 8, "block": "minecraft:quartz_ore" },
+
+
+                    { "speed": 9, "block": "minecraft:stone" },
+                    { "speed": 9, "block": "minecraft:granite" },
+                    { "speed": 9, "block": "minecraft:diorite" },
+                    { "speed": 9, "block": "minecraft:andesite" },
+                    { "speed": 9, "block": "minecraft:tuff" },
+                    { "speed": 9, "block": "minecraft:calcite" },
+                    { "speed": 9, "block": "minecraft:basalt" },
+                    { "speed": 9, "block": "minecraft:cobblestone" },
+                    { "speed": 9, "block": "minecraft:end_stone" },
+                    { "speed": 9, "block": "minecraft:blackstone" },
+                    { "speed": 9, "block": "minecraft:smooth_basalt" },
+                    { "speed": 9, "block": "minecraft:netherrack" },
+
+                    { "speed": 6, "block": "minecraft:gold_block" },
+                    { "speed": 6, "block": "minecraft:diamond_block" },
+                    { "speed": 6, "block": "minecraft:iron_block" },
+                    { "speed": 6, "block": "minecraft:coal_block" },
+                    { "speed": 6, "block": "minecraft:lapis_block" },
+                    { "speed": 6, "block": "minecraft:emerald_block" },
+                    { "speed": 6, "block": "minecraft:netherite_block" },
+                    { "speed": 6, "block": "minecraft:copper_block" },
+                    { "speed": 6, "block": "minecraft:amethyst_block" },
+                    { "speed": 6, "block": "minecraft:raw_iron_block" },
+                    { "speed": 6, "block": "minecraft:raw_gold_block" },
+                    { "speed": 6, "block": "minecraft:raw_copper_block" },
+
+                    { "speed": 3, "block": "minecraft:gravel" },
+                    { "speed": 3, "block": "minecraft:sand" },
+                    { "speed": 3, "block": "minecraft:sandstone" },
+                    { "speed": 3, "block": "minecraft:red_sandstone" },
+                    { "speed": 3, "block": "minecraft:dirt" },
+                    { "speed": 3, "block": "minecraft:grass_block" }
+                ]
+            },
+            "minecraft:enchantable": { "slot": "pickaxe", "value": 10 },
+            "minecraft:durability": { "max_durability": 2300 },
+            "minecraft:repairable": {
+                "repair_items": [{ "items": ["diamond"], "repair_amount": 1800 }]
+            }
+        }
+    }
+}

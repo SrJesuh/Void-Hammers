@@ -1,0 +1,24 @@
+{
+	"resource_pack_name": "Hammers",
+	"texture_name": "atlas.items",
+	"texture_data": {
+		"void_gold_hammer": {
+			"textures": "textures/items/gold_hammer"
+		},
+		"void_copper_hammer": {
+			"textures": "textures/items/copper_hammer"
+		},
+		"void_iron_hammer": {
+			"textures": "textures/items/iron_hammer"
+		},
+		"void_diamond_hammer": {
+			"textures": "textures/items/diamond_hammer"
+		},
+		"void_netherite_hammer": {
+			"textures": "textures/items/netherite_hammer"
+		},
+		"void_reinforced_stick": {
+			"textures": "textures/items/reinforced_stick"
+		}
+	}
+}

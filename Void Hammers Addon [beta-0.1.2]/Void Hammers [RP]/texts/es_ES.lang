@@ -1,0 +1,8 @@
+pack.name=Void Hammers [RP] [beta - 0.1.1]
+pack.description=¡Martillos! Si... De momento solo hay eso.
+item.void:iron_hammer=Martillo de Hierro
+item.void:copper_hammer=Martillo de Cobre
+item.void:gold_hammer=Martillo de Oro
+item.void:diamond_hammer=§dMartillo de Diamante§r
+item.void:netherite_hammer=§dMartillo de Inframundita§r
+item.void:reinforced_stick=Palo Reforzado
